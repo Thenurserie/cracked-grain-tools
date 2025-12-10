@@ -1,0 +1,431 @@
+{
+  "categories": [
+    {
+      "id": "starter",
+      "name": "Starter Kit Guides",
+      "description": "Everything you need to know to brew your first batch",
+      "icon": "🎯",
+      "difficulty": "Beginner"
+    },
+    {
+      "id": "basics",
+      "name": "Brewing Basics",
+      "description": "Core techniques every homebrewer should master",
+      "icon": "📚",
+      "difficulty": "Beginner"
+    },
+    {
+      "id": "all-grain",
+      "name": "All-Grain Brewing",
+      "description": "Take your brewing to the next level",
+      "icon": "🌾",
+      "difficulty": "Intermediate"
+    },
+    {
+      "id": "fermentation",
+      "name": "Fermentation",
+      "description": "Understanding yeast and fermentation science",
+      "icon": "🧪",
+      "difficulty": "Intermediate"
+    },
+    {
+      "id": "packaging",
+      "name": "Packaging",
+      "description": "Bottling, kegging, and carbonation",
+      "icon": "🍺",
+      "difficulty": "Beginner"
+    },
+    {
+      "id": "advanced",
+      "name": "Advanced Techniques",
+      "description": "Water chemistry, recipe formulation, and more",
+      "icon": "🔬",
+      "difficulty": "Advanced"
+    }
+  ],
+  "guides": [
+    {
+      "id": "first-brew",
+      "categoryId": "starter",
+      "title": "Your First Brew Day",
+      "summary": "A complete walkthrough of brewing your first batch of beer using an extract kit.",
+      "difficulty": "Beginner",
+      "estimatedTime": "4-5 hours",
+      "content": "Congratulations on starting your homebrewing journey! This guide will walk you through every step of brewing your first batch using an extract kit...",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Gather Your Equipment",
+          "content": "Before brew day, make sure you have all your equipment ready and sanitized. You'll need: fermenter, airlock, brewing kettle (at least 3 gallons), large spoon, thermometer, and hydrometer.",
+          "tips": ["Lay everything out the night before", "Double-check you have all ingredients"],
+          "warnings": ["Never use damaged equipment"]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sanitize Everything",
+          "content": "Sanitation is the most important step in brewing. Use a no-rinse sanitizer like Star San on everything that will touch your beer after the boil.",
+          "tips": ["If in doubt, sanitize it", "Star San foam is fine - don't fear the foam"],
+          "warnings": ["Never skip sanitation - it's the #1 cause of bad batches"]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Heat Your Water",
+          "content": "Fill your kettle with 2.5-3 gallons of water and heat to 160°F for steeping specialty grains (if your kit includes them).",
+          "tips": ["Use a thermometer - don't guess", "Filtered or spring water gives better results than tap"]
+        },
+        {
+          "stepNumber": 4,
+          "title": "Steep Specialty Grains",
+          "content": "If your kit includes specialty grains in a muslin bag, steep them like tea at 150-160°F for 20-30 minutes. Remove the bag and let it drip - don't squeeze.",
+          "tips": ["Think of it like making tea", "Squeezing extracts tannins that taste harsh"]
+        },
+        {
+          "stepNumber": 5,
+          "title": "Add Malt Extract",
+          "content": "Remove the kettle from heat. Add your liquid or dry malt extract, stirring constantly to prevent scorching on the bottom. Once dissolved, return to heat.",
+          "tips": ["Turn off the burner before adding extract", "Stir from the bottom up"],
+          "warnings": ["Extract can burn and create off-flavors if it sits on the bottom"]
+        },
+        {
+          "stepNumber": 6,
+          "title": "The Boil",
+          "content": "Bring to a rolling boil and add hops according to your recipe schedule. A typical schedule: bittering hops at 60 minutes, flavor hops at 15-20 minutes, aroma hops at 5 minutes or flameout.",
+          "tips": ["Watch for boilovers - they happen fast!", "Set timers for each hop addition"],
+          "warnings": ["Boilovers are messy and lose precious wort"]
+        },
+        {
+          "stepNumber": 7,
+          "title": "Cool the Wort",
+          "content": "Cool your wort to 65-70°F as quickly as possible. Use an ice bath in your sink or a wort chiller. Fast cooling prevents off-flavors and reduces contamination risk.",
+          "tips": ["Ice bath: put kettle in sink filled with ice water", "Stir occasionally to speed cooling"]
+        },
+        {
+          "stepNumber": 8,
+          "title": "Transfer to Fermenter",
+          "content": "Pour the cooled wort into your sanitized fermenter. If making a 5-gallon batch, add cool water to reach 5 gallons total. Splash it in - oxygen is good at this stage!",
+          "tips": ["Splashing aerates the wort - yeast needs oxygen to start"]
+        },
+        {
+          "stepNumber": 9,
+          "title": "Pitch the Yeast",
+          "content": "Check that your wort is below 75°F, then add (pitch) your yeast. Dry yeast can be sprinkled on top; liquid yeast should be shaken first.",
+          "tips": ["Warmer than 75°F can kill or stress the yeast", "Room temperature yeast works best"]
+        },
+        {
+          "stepNumber": 10,
+          "title": "Seal and Wait",
+          "content": "Attach your airlock (filled with sanitizer or water), put your fermenter in a dark place at 65-72°F, and wait. You should see bubbling within 24-48 hours.",
+          "tips": ["Consistent temperature is more important than exact temperature", "Don't open it to peek!"]
+        }
+      ],
+      "relatedGuides": ["sanitation-basics", "fermentation-guide", "bottling-basics"]
+    },
+    {
+      "id": "sanitation-basics",
+      "categoryId": "basics",
+      "title": "Sanitation 101",
+      "summary": "Learn why sanitation is the most critical skill in homebrewing and how to do it right.",
+      "difficulty": "Beginner",
+      "estimatedTime": "15 minutes",
+      "content": "The #1 cause of bad homebrew is poor sanitation. Wild yeast and bacteria are everywhere, and they love the sugary environment of your beer...",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Clean vs. Sanitize",
+          "content": "Cleaning removes visible dirt and residue. Sanitizing kills microorganisms. You must clean BEFORE you sanitize - sanitizer doesn't work on dirty surfaces.",
+          "tips": ["Clean with PBW or OxiClean", "Sanitize with Star San or Iodophor"]
+        },
+        {
+          "stepNumber": 2,
+          "title": "When to Sanitize",
+          "content": "Sanitize everything that touches your beer AFTER the boil. The boil itself sanitizes the wort. Post-boil, everything is a contamination risk.",
+          "tips": ["Pre-boil equipment just needs to be clean", "Post-boil equipment must be sanitized"]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Using Star San",
+          "content": "Mix 1 oz Star San per 5 gallons of water. Contact time is 30 seconds. No rinsing needed - the foam is safe and actually contains sanitizer.",
+          "tips": ["Don't fear the foam!", "Keep a spray bottle of Star San solution handy"],
+          "warnings": ["Don't rinse - tap water reintroduces bacteria"]
+        }
+      ],
+      "relatedGuides": ["first-brew", "troubleshooting"]
+    },
+    {
+      "id": "fermentation-guide",
+      "categoryId": "fermentation",
+      "title": "Understanding Fermentation",
+      "summary": "How yeast transforms your wort into beer, and how to manage the process.",
+      "difficulty": "Intermediate",
+      "estimatedTime": "30 minutes read",
+      "content": "Fermentation is where the magic happens. Yeast consumes sugar and produces alcohol and CO2. Understanding this process helps you make better beer...",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "The Lag Phase",
+          "content": "For the first 12-24 hours after pitching, yeast is absorbing oxygen and nutrients, building cell walls, and reproducing. You won't see much activity yet.",
+          "tips": ["No bubbles yet? Don't panic - lag phase is normal", "Good aeration shortens lag phase"]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Active Fermentation",
+          "content": "This is when fermentation is most vigorous - lots of bubbling, possibly a krausen (foam) on top. Lasts 2-4 days for ales. Temperature control is critical here.",
+          "tips": ["Keep temperature steady - swings cause off-flavors", "Ales: 65-72°F, Lagers: 48-55°F"],
+          "warnings": ["High temps (75°F+) produce fusel alcohols - hot, harsh flavors"]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Conditioning",
+          "content": "After active fermentation slows, yeast cleans up byproducts (diacetyl, acetaldehyde). Don't rush this - give it 1-2 weeks for ales, longer for lagers.",
+          "tips": ["Patience makes better beer", "A slight temperature rise at the end helps cleanup"]
+        },
+        {
+          "stepNumber": 4,
+          "title": "When Is It Done?",
+          "content": "Fermentation is complete when gravity readings are stable over 2-3 days and you've reached your expected final gravity. Don't rely on airlock activity alone.",
+          "tips": ["Always verify with hydrometer readings", "Expected FG depends on yeast attenuation"]
+        }
+      ],
+      "relatedGuides": ["yeast-starters", "temperature-control", "first-brew"]
+    },
+    {
+      "id": "bottling-basics",
+      "categoryId": "packaging",
+      "title": "Bottling Your Beer",
+      "summary": "How to bottle your homebrew with the right carbonation.",
+      "difficulty": "Beginner",
+      "estimatedTime": "2-3 hours",
+      "content": "Bottling is the final step before you can enjoy your creation. Done right, you'll have perfectly carbonated, clear beer...",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Confirm Fermentation is Complete",
+          "content": "Take gravity readings 2-3 days apart. If they're identical and close to your expected FG, you're ready to bottle.",
+          "tips": ["Rushing leads to bottle bombs", "When in doubt, wait another few days"],
+          "warnings": ["NEVER bottle if fermentation isn't complete - bottles can explode"]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Calculate Priming Sugar",
+          "content": "Use a priming calculator (we have one in our tools!). For most ales, aim for 2.4-2.6 volumes of CO2. Typically about 4-5 oz of corn sugar for 5 gallons.",
+          "tips": ["Use our calculator for exact amounts", "Corn sugar is most predictable"],
+          "warnings": ["Too much sugar = bottle bombs"]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Prepare Priming Solution",
+          "content": "Boil priming sugar in 1-2 cups of water for 5 minutes. This sanitizes it and helps it dissolve evenly.",
+          "tips": ["Let it cool before adding to beer"]
+        },
+        {
+          "stepNumber": 4,
+          "title": "Transfer and Mix",
+          "content": "Add priming solution to your bottling bucket, then rack beer on top. The swirling action mixes it evenly. Avoid splashing - oxygen is bad now.",
+          "tips": ["Don't stir vigorously - gentle mixing only", "Minimize oxygen exposure"],
+          "warnings": ["Oxidation causes cardboard/sherry flavors"]
+        },
+        {
+          "stepNumber": 5,
+          "title": "Fill and Cap",
+          "content": "Fill bottles to 1 inch from the top. Cap immediately. Oxygen exposure is your enemy at this stage.",
+          "tips": ["Work efficiently", "Have caps ready to go"]
+        },
+        {
+          "stepNumber": 6,
+          "title": "Condition",
+          "content": "Store bottles at room temperature (68-75°F) for 2-3 weeks. Yeast needs warmth to carbonate. After that, refrigerate and enjoy!",
+          "tips": ["Warmer = faster carbonation", "Chill for 24 hours before drinking for best clarity"]
+        }
+      ],
+      "relatedGuides": ["kegging-basics", "priming-sugar-calculator"]
+    },
+    {
+      "id": "kegging-basics",
+      "categoryId": "packaging",
+      "title": "Introduction to Kegging",
+      "summary": "Skip the bottles and serve draft beer at home.",
+      "difficulty": "Intermediate",
+      "estimatedTime": "30 minutes",
+      "content": "Kegging is faster than bottling, gives you more control over carbonation, and lets you serve draft beer at home...",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Equipment Overview",
+          "content": "You'll need: Cornelius (Corny) keg, CO2 tank and regulator, gas and liquid disconnects, and a way to keep it cold (kegerator or keezer).",
+          "tips": ["Ball lock kegs are most common for homebrew", "Start with a 5lb CO2 tank"]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Clean and Sanitize",
+          "content": "Disassemble keg, clean all parts, replace O-rings if needed. Sanitize by filling with Star San solution and pushing it out with CO2.",
+          "tips": ["Keep spare O-rings on hand", "Inspect dip tubes for buildup"]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Transfer Beer",
+          "content": "Rack beer into sanitized keg, leaving behind sediment. Seal the lid, then purge headspace with CO2 (3-4 times) to remove oxygen.",
+          "tips": ["Closed transfers reduce oxidation", "Purging is critical for hop-forward beers"]
+        },
+        {
+          "stepNumber": 4,
+          "title": "Force Carbonate",
+          "content": "Set regulator to serving pressure (10-12 PSI for most ales) and wait 1-2 weeks. Or use 'burst carbonation': 30 PSI for 24-48 hours, then reduce to serving pressure.",
+          "tips": ["Burst method is faster but can over-carbonate", "Use our PSI calculator for exact settings"]
+        },
+        {
+          "stepNumber": 5,
+          "title": "Serve",
+          "content": "Connect to your tap system and pour! First pour may be foamy as lines equalize. Adjust PSI if needed.",
+          "tips": ["Keep beer and lines cold", "Short lines need lower pressure"]
+        }
+      ],
+      "relatedGuides": ["bottling-basics", "force-carbonation-calculator"]
+    },
+    {
+      "id": "all-grain-basics",
+      "categoryId": "all-grain",
+      "title": "All-Grain Brewing Basics",
+      "summary": "Move beyond extract brewing and mash your own grains.",
+      "difficulty": "Intermediate",
+      "estimatedTime": "6-8 hours brew day",
+      "content": "All-grain brewing gives you complete control over your beer's character. Instead of using malt extract, you'll convert starches in malted grain into fermentable sugars...",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Understanding the Mash",
+          "content": "The mash is where enzymes in malted grain convert starches to sugars. You'll hold crushed grain at specific temperatures (typically 148-158°F) for 60 minutes.",
+          "tips": ["Lower temps (148°F) = more fermentable, drier beer", "Higher temps (156°F) = more body, sweeter beer"]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Equipment Needed",
+          "content": "You'll need a mash tun (cooler with false bottom works great), larger kettle (10+ gallons), grain mill or pre-crushed grain, and a way to heat sparge water.",
+          "tips": ["A 10-gallon cooler is perfect for 5-gallon batches", "Consider a brew-in-a-bag (BIAB) setup to start simple"]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Calculate Water Volumes",
+          "content": "Use our mash calculator! Typical ratio is 1.25-1.5 quarts of water per pound of grain. You'll also need sparge water to rinse sugars from the grain.",
+          "tips": ["Account for grain absorption (~0.125 gal/lb)", "Use our strike temperature calculator"]
+        },
+        {
+          "stepNumber": 4,
+          "title": "The Mash Process",
+          "content": "Heat strike water to calculated temperature, add grain while stirring, check temperature, close lid and wait 60 minutes. Check temperature occasionally - insulated coolers hold well.",
+          "tips": ["Stir well to avoid dough balls", "A stuck mash can be fixed by stirring and recirculating"]
+        },
+        {
+          "stepNumber": 5,
+          "title": "Lautering and Sparging",
+          "content": "After mashing, slowly drain the sweet wort (lautering) while adding sparge water on top (sparging). This rinses remaining sugars from the grain bed.",
+          "tips": ["Slow and steady wins the race", "Don't let the grain bed go dry"],
+          "warnings": ["Don't over-sparge - stop when runnings hit 1.010 gravity to avoid tannins"]
+        },
+        {
+          "stepNumber": 6,
+          "title": "Continue to Boil",
+          "content": "Once you've collected your pre-boil volume, proceed with the boil exactly like extract brewing. You did it - you mashed!",
+          "tips": ["Take a pre-boil gravity reading to calculate efficiency"]
+        }
+      ],
+      "relatedGuides": ["water-chemistry", "mash-calculator", "efficiency-tips"]
+    },
+    {
+      "id": "water-chemistry",
+      "categoryId": "advanced",
+      "title": "Water Chemistry for Brewers",
+      "summary": "How water affects your beer and how to adjust it.",
+      "difficulty": "Advanced",
+      "estimatedTime": "45 minutes",
+      "content": "Water is 90%+ of your beer. Its mineral content affects mash pH, hop expression, and overall flavor. Understanding water chemistry takes your brewing to the next level...",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Key Minerals",
+          "content": "The big 6: Calcium (Ca), Magnesium (Mg), Sodium (Na), Sulfate (SO4), Chloride (Cl), and Bicarbonate (HCO3). Each affects flavor and brewing chemistry differently.",
+          "tips": ["Calcium aids enzyme activity and yeast health", "Sulfate accentuates hop bitterness", "Chloride enhances malt fullness"]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Get Your Water Report",
+          "content": "Contact your water utility for a report, or get a Ward Labs brewing water test (~$30). You need to know what you're starting with before making adjustments.",
+          "tips": ["Ward Labs is the gold standard for homebrewers"]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Sulfate to Chloride Ratio",
+          "content": "This ratio is key for beer style. Hoppy beers want higher sulfate (2:1 or more). Malty beers want more chloride (1:2). Balanced styles are around 1:1.",
+          "tips": ["Burton-on-Trent style for IPAs: high sulfate", "Dublin style for stouts: higher chloride"]
+        },
+        {
+          "stepNumber": 4,
+          "title": "Mash pH",
+          "content": "Target mash pH is 5.2-5.6. This affects enzyme efficiency and flavor. Lighter malts need more acid; darker malts are naturally acidic.",
+          "tips": ["Measure pH at mash temp or adjust reading if at room temp", "Acidulated malt or lactic acid can lower pH"]
+        },
+        {
+          "stepNumber": 5,
+          "title": "Common Additions",
+          "content": "Gypsum (calcium sulfate) for hoppy beers. Calcium chloride for malty beers. Baking soda raises pH. Lactic or phosphoric acid lowers pH.",
+          "tips": ["Start with small additions - you can always add more", "Use brewing software like Bru'n Water"]
+        }
+      ],
+      "relatedGuides": ["all-grain-basics", "water-calculator"]
+    },
+    {
+      "id": "troubleshooting",
+      "categoryId": "basics",
+      "title": "Troubleshooting Common Problems",
+      "summary": "Diagnose and fix common homebrewing issues.",
+      "difficulty": "Beginner",
+      "estimatedTime": "Reference guide",
+      "content": "Every brewer faces problems. Here's how to identify and fix the most common issues...",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "No Fermentation Activity",
+          "content": "If airlock isn't bubbling after 48 hours: Check seal on fermenter (CO2 might be escaping elsewhere). Verify temperature isn't too cold. Consider repitching yeast.",
+          "tips": ["An unsealed lid is the most common cause", "Some fermenters don't bubble much - check gravity instead"]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Fermentation Stuck",
+          "content": "If gravity stops dropping before reaching FG: Warm it up slightly (swirl and move to warmer spot). Pitch more yeast. Check that you pitched enough initially.",
+          "tips": ["High-gravity beers need more yeast", "Some yeasts are 'lazy' - give them time"]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Off-Flavors: Butter/Butterscotch (Diacetyl)",
+          "content": "Caused by incomplete fermentation. Fix: Raise temperature slightly at end of fermentation. Give yeast more time to clean up. Increase pitch rate next time.",
+          "tips": ["A 'diacetyl rest' (raise to 65-68°F for 2-3 days) helps"]
+        },
+        {
+          "stepNumber": 4,
+          "title": "Off-Flavors: Green Apple (Acetaldehyde)",
+          "content": "Beer was packaged too soon. Fix: Let it condition longer - yeast will clean it up. Next time, give fermentation more time.",
+          "tips": ["Very common in young beer", "Will improve with time"]
+        },
+        {
+          "stepNumber": 5,
+          "title": "Off-Flavors: Band-Aid/Plastic (Phenolic)",
+          "content": "Usually caused by wild yeast contamination or chlorine in water. Fix: Improve sanitation. Use filtered water or Campden tablets to remove chlorine.",
+          "tips": ["Certain yeast strains are supposed to be phenolic (Hefeweizen, Belgian)", "If unexpected, it's contamination"]
+        },
+        {
+          "stepNumber": 6,
+          "title": "Flat Beer",
+          "content": "Not enough priming sugar, yeast was dead, or bottles aren't sealing. Fix: Try warming bottles. Check cap seals. For kegs, check CO2 connections.",
+          "tips": ["Add a few grains of fresh yeast when bottling high-ABV beers"]
+        },
+        {
+          "stepNumber": 7,
+          "title": "Over-Carbonated / Gushers",
+          "content": "Too much priming sugar, bottled before fermentation complete, or infection. Refrigerate immediately to slow. May need to carefully vent bottles.",
+          "tips": ["Always verify FG before bottling", "Use a priming calculator"],
+          "warnings": ["Severely overcarbonated bottles can explode - handle carefully"]
+        }
+      ],
+      "relatedGuides": ["sanitation-basics", "fermentation-guide"]
+    }
+  ]
+}
